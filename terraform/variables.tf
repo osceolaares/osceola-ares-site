@@ -97,7 +97,8 @@ variable "amplify_redeploy_schedule_expression" {
 }
 
 variable "gh_access_token" {
-  description = "GitHub access token for CI/CD or API access"
+  description = "Optional GitHub access token for initial Amplify repository connection"
   type        = string
   sensitive   = true
+  default     = null
 }
