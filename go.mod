@@ -3,6 +3,7 @@ module github.com/osceolaares/osceola-ares-site
 go 1.21
 
 require (
+	github.com/krisk/Fuse v7.5.0+incompatible
 	github.com/GoogleChrome/workbox v7.4.1+incompatible // indirect
 	github.com/KaTeX/KaTeX v0.17.0 // indirect
 	github.com/desandro/masonry v4.2.2+incompatible // indirect
